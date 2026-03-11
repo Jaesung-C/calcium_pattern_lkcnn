@@ -1,0 +1,8 @@
+Bursting
+Chaotic
+Oscillatory
+Quasiperiodic
+S2P
+S3P
+S4P
+SteadyState

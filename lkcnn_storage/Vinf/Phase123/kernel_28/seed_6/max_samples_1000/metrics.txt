@@ -1,0 +1,43 @@
+Overall Accuracy: 0.9900
+
+Per-class metrics:
+
+Bursting:
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+
+Chaotic:
+Precision: 0.9679
+Recall: 0.9526
+F1-score: 0.9602
+
+Oscillatory:
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+
+Quasiperiodic:
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+
+S2P:
+Precision: 0.9622
+Recall: 0.9889
+F1-score: 0.9753
+
+S3P:
+Precision: 0.9775
+Recall: 0.9731
+F1-score: 0.9753
+
+S4P:
+Precision: 0.9683
+Recall: 0.9632
+F1-score: 0.9657
+
+SteadyState:
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000

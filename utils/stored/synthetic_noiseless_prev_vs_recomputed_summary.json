@@ -1,0 +1,8 @@
+{
+  "synthetic_noiseless_prev_vs_recomputed_max_abs_pct": 0.0,
+  "regime": {
+    "train_v": "Vinf",
+    "seed": 6,
+    "test_v": "Vinf"
+  }
+}
